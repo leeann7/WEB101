@@ -1,0 +1,297 @@
+.flexcontainer{
+    display: flex;
+    justify-content: space-around;
+}
+
+html{
+    background-color: var(darksalmon);
+}
+
+body{
+    background-color: var(--background);
+    font-size: 16px;
+    color: deeppink;
+    font-family: sans-serif;
+    margin: 50px;
+}
+button{
+    background-color: var(--accentbrown);
+    color: white;
+    border: none;
+    padding: 5px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.tinyimg {
+    width: 100px;
+    height: 100px;
+}
+.smallerimg {
+    width: 200px;
+    height: 200px;
+}
+.longimg{
+    width: 200px;
+    height: 275px;
+}
+
+.darkbrown{
+    color: var(--darkbrown);
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.lightbrown{
+    color: var(--lightbrown);
+    font-size: 15px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.subtitle{
+    color: var(--subtitlebrown);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header-container{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-top: auto;
+}
+
+.events-container{
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    margin-top: auto;
+    
+}
+
+
+
+#about {}
+
+#events {}
+
+#links {}
+
+button:hover {
+    background-color: var(--darkbrown);
+}
+
+.block{
+    color: var(--darkbrown);
+}
+
+.block :hover{
+    background-color: var(--accentbrown);
+}
+
+.header { /* Example A: This styles elements with class="header" */
+    
+}
+
+.footer { /* Example B: This styles elements with class="footer" */
+    
+}
+
+a:linked{
+    color: var(--accentbrown)
+}
+a:visited{
+    color: var(--darkbrown);
+}
+a:hover{
+    color: var(--background);
+    background-color: var(--accentbrown);
+    border-radius: 5px;
+}
+a:active{
+    color: var(--darkbrown);
+}
+
+:root
+{
+    --darkbrown: #B06D52;
+    --lightbrown: #C08A75;
+    --subtitlebrown: #A77B7B;
+    --background: #F7F0E8;
+    --accentbrown: #D8B7AA;
+    --pinkbrown: #A77B7B;
+
+    --dmbackground: #361D0D;
+    --dmbutton: #412310;
+    --pink: #B57878;
+    --dmdarkbrown: #412310;
+    --darkpink: #924F59;
+    --gold: #9F8150;
+    --lightpink: #D0A9A9;
+    --dmlightbrown: #9F7F7F;
+    --redpink: #713D41;
+}
+
+.navbar ul {
+    z-index: 1000; /* Ensures the navbar is on top of other elements */
+    list-style-type: none;   
+    overflow: hidden;
+    position: fixed;
+    color: var(--lightbrown);
+    
+    }
+
+.navbar ul li {
+    float: left;
+    margin: 10px;
+}
+
+.navbar ul li a {
+    display: block;
+    text-decoration: none;
+    background-color: var(--background)
+}
+
+.navbar ul li a:hover {
+    text-decoration: underline;
+    color: var(--darkbrown);
+}
+
+/* Add style to button */
+#theme-button {
+    background-color: var(--darkbrown);
+    border-radius: 15px;
+    padding: 5px 5px;
+    font-weight: bold;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.dark-mode #theme-button{
+    background-color: var(--redpink);
+}
+
+/* Default dark mode style */
+.dark-mode {
+    background-color: var(--dmbackground);
+}
+
+/* Example: Different dark mode style for h1 */
+.dark-mode h1 {
+    color: var(--darkpink);
+}
+
+.dark-mode p{
+    color: var(--lightpink);
+}
+
+.dark-mode button{
+    background-color: var(--redpink);
+    color: var(--lightpink);
+}
+
+.dark-mode .navbar{
+    background-color: var(--redpink);
+}
+
+/* Example: Different dark mode style for visited links */
+.dark-mode a:visited * {
+
+}
+
+.dark-mode a{
+    color: var(--darkpink);
+}
+
+.block .dark-mode :hover{
+    background-color: var(--gold);
+}
+
+.rsvp-container{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    width: 100%;
+    padding-bottom: 50px;
+    
+
+}
+
+.rsvp-para{
+    color: var(--darkbrown);
+    font-size: 15px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding-right: 10px;
+    width: 55%;
+}
+
+.rsvp-participants{
+    color: var(--lightbrown);
+    font-size: 12px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding-right: 10px;
+    width: 45%;
+}
+label{
+    color: var(--lightbrown);
+}
+
+.error{
+    border-style: solid;
+    border-width: 2px;
+    background-color: lightcoral;
+    border-color: red;
+}
+
+/* .form-container input{
+    background-color: white;
+    border-color: white;
+} */
+
+
+.modal {
+  display: none;   /* modal should be hidden by default*/
+  position: fixed; /* modal cannot move around the screen */
+  z-index: 2;      /* modal appears above other elements */ 
+  
+
+  /* TODO: Make the modal fill the entire screen */
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+
+  /* Add a semi-transparent background to shadow non-modal elements*/
+  background-color: rgba(0,0,0,0.4); /* 40% opacity black */
+
+  /* Flexbox settings for modal */
+  /* These won't apply until we update "display:" from "hidden" to "flex" in our JS */
+  flex-direction: column; 
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-container {
+    /* Change modal size and spacing here */
+    padding: 50px;
+    width: 55%;
+
+    /* Customize modal style here */
+    background-color: var(--pink);
+    color: var(--background);
+    text-align: center;
+    font-size: 1.5rem;
+    font-family: 'Lucida Console', Monoco, monospace;
+    border-radius: 50px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+
+    /* Optional: Use flexbox to customize .modal-item layout */
+    display: flex;
+
+}
+
+#modal-item{
+    align-content: center;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    transform: rotate(0deg);
+}
